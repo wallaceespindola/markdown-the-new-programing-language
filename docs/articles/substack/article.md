@@ -2,6 +2,7 @@
 Platform: Substack (Code & Coffee)
 Live: https://wallaceespindola.substack.com/p/markdown-is-becoming-the-language
 Published: 2026-07-02
+Tags: technology, AI, SoftwareDevelopment, markdown, programming, SpecDrivenDevelopment
 Subscribe widgets left out of this copy
 -->
 

@@ -5,7 +5,7 @@ Title: Markdown is the new programming language, minus the compiler
 Spaces (max 4): AI Engineering, Agents, Vibe-coding
 Tags: Spec-driven development, Markdown, Claude
 Cover: banner.jpg (first image, 1600x900); second image: diagrams/missing-compiler.png
-Live: https://ai.lounge.ai/p/c1d7a7ea-9ea8-4f86-8aa9-812e07abb498
+Live: https://ai.lounge.ai/p/markdown-is-the-new-programming-language-minus-the-compiler-dec-28-2026
 Published: 2026-12-28
 First published version of the idea: https://dev.to/wallaceespindola/markdown-the-new-programming-language-exploring-spec-driven-development-in-the-ai-era-2na2
 -->

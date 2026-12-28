@@ -2,7 +2,7 @@
 Platform: Hashnode (adapted republish)
 Live: https://wallaceespindola.hashnode.dev/is-markdown-becoming-a-programming-language-spec-driven-development-with-ai
 Canonical: https://dev.to/wallaceespindola/markdown-the-new-programming-language-exploring-spec-driven-development-in-the-ai-era-2na2
-Tags: ai, markdown, programming, software-development, spec-driven-development
+Tags: ai, markdown, programming-blogs, software-development, spec-driven-development
 -->
 
 # Is Markdown becoming a programming language? Spec-driven development with AI

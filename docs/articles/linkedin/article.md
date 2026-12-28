@@ -325,3 +325,5 @@ Senior Software Engineer | Solution Architect | AI & Cloud Enthusiast
 💼 LinkedIn <https://www.linkedin.com/in/wallaceespindola/>
 
 💻 GitHub <https://github.com/wallaceespindola>
+
+\#SpecDrivenDevelopment #Markdown #SoftwareEngineering #ArtificialIntelligence #AICoding

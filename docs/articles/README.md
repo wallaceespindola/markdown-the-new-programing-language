@@ -9,7 +9,7 @@ Local copies of the series, one folder per platform, with the images and diagram
 | [LinkedIn](linkedin/article.md) | Markdown: The New Programming Language | [Live](https://www.linkedin.com/pulse/markdown-new-programming-language-wallace-espindola-0fi8e/) |
 | [Substack](substack/article.md) | Markdown Is Becoming the Language We Use to Build Software | [Live](https://wallaceespindola.substack.com/p/markdown-is-becoming-the-language) |
 | [Hashnode](hashnode/article.md) | Is Markdown becoming a programming language? Spec-driven development with AI | [Live](https://wallaceespindola.hashnode.dev/is-markdown-becoming-a-programming-language-spec-driven-development-with-ai) |
-| [AI Lounge](ailounge/article.md) | Markdown is the new programming language, minus the compiler | [Live](https://ai.lounge.ai/p/c1d7a7ea-9ea8-4f86-8aa9-812e07abb498) |
+| [AI Lounge](ailounge/article.md) | Markdown is the new programming language, minus the compiler | [Live](https://ai.lounge.ai/p/markdown-is-the-new-programming-language-minus-the-compiler-dec-28-2026) |
 | [HackerNoon](hackernoon/article.md) | Your AI Agent Doesn't Need a Better Prompt. It Needs a Spec. | Submitted, not published |
 
 ## Which example goes with what

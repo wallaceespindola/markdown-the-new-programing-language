@@ -2,7 +2,7 @@
 Platform: Medium
 Live: https://medium.com/@wallaceespindola/markdown-is-becoming-the-language-of-software-engineering-in-the-ai-era-f727dbce788c
 Published: 2026-07-02
-Topics: Software Engineering, Artificial Intelligence, Programming, Software Development, AI Agent
+Topics: Artificial Intelligence, AI Agent, Programming, Software Development, Spec Driven Development
 -->
 
 # Markdown Is Becoming the Language of Software Engineering in the AI Era
