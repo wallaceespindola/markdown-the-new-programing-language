@@ -8,7 +8,7 @@ Hashtags: #SpecDrivenDevelopment #Markdown #SoftwareEngineering #ArtificialIntel
 
 *How Spec-Driven Development Will Transform AI Software Engineering*
 
-![Glowing specification document at the centre, connected to diagrams, a database, code, security and performance icons](banner.png)
+![Abstract ribbon of blue light on a dark background with the words Markdown as code](banner.png)
 
 > *"We're entering an era where software is no longer primarily written. It's increasingly specified."*
 

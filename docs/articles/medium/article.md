@@ -9,9 +9,7 @@ Topics: Software Engineering, Artificial Intelligence, Programming, Software Dev
 
 *Why Spec-Driven Development May Be the Most Important AI Pattern We Adopt This Decade*
 
-![Laptop, coffee mug and notebook next to a glowing specification file that planner, engineer and tester agents turn into an implementation, under the words From Specifications to Software](banner.png)
-
-AI generated image, spec-driven-development
+![Abstract ribbon of magenta and orange light on a dark background with the words Intent first](banner.png)
 
 *“Every technological shift changes what developers spend most of their time thinking about.”*
 

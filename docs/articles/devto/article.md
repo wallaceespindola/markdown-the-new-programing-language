@@ -7,7 +7,7 @@ Tags: ai, programming, markdown, softwareengineering
 
 # Markdown: The New Programming Language? Exploring Spec-Driven Development in the AI Era
 
-![Spec-driven development flow: Markdown files in a specs folder feed one specification, which AI planner, engineer and tester agents and a human reviewer turn into software](banner.png)
+![Abstract ribbon of pink and yellow light on a dark background with the words Specs into code](banner.png)
 
 > *What if the most important file in your next software project isn't a `.java`, `.ts`, or `.py` file—but a `.md` file?*
 

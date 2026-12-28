@@ -7,7 +7,7 @@ Tags: ai, markdown, programming, software-development, spec-driven-development
 
 # Is Markdown becoming a programming language? Spec-driven development with AI
 
-![Spec-driven development flow: Markdown files in a specs folder feed one specification, which AI planner, engineer and tester agents and a human reviewer turn into software](banner.png)
+![Abstract ribbon of teal and lilac light on a dark background with the words Spec to software](banner.png)
 
 > *In an AI-assisted project, the most important file may not be a `.java`, `.ts` or `.py` file at all. It may be a `.md` file.*
 

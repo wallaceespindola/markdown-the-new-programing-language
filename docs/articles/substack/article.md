@@ -9,9 +9,7 @@ Subscribe widgets left out of this copy
 
 *Thoughts on Spec-Driven Development, AI, and the Future of Engineering*
 
-![Coffee mug, notebook and laptop with a glowing row of icons: idea, specification, plan, tasks, code](banner.png)
-
-AI-generated image, spec-driven development
+![Abstract ribbon of amber light on a dark background with the words Spec first](banner.png)
 
 ***Welcome back to Code & Coffee.***
 
