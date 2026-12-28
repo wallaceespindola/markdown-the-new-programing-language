@@ -62,7 +62,17 @@ A compiler rejects a program it can't understand. An agent doesn't. Give it a va
 
 It also isn't deterministic. Birgitta Böckeler tested three spec-driven tools for [an article on martinfowler.com](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) and got different code when she generated more than once from the same spec. She also saw an agent misread notes about existing classes and create duplicates of them.
 
-So the checks a compiler would give you have to come from somewhere else: tests and human review, which either ship the code or send you back to `spec.md`. The diagram in this post shows both flows.
+So the checks a compiler would give you have to come from somewhere else: tests and human review, which either ship the code or send you back to `spec.md`. Here are both flows (the full diagram is at the end of the post):
+
+```text
+Classic:    source code -> compiler -> program
+                 ^            |
+                 +-- errors --+
+
+Agent era:  spec.md -> agent (guesses if vague) -> code -> tests + review -> ship
+               ^                                                 |
+               +----------------- fix the spec ------------------+
+```
 
 ![Two flows, one above the other. Classic: source code goes through a compiler that rejects errors, then becomes a program. Agent era: spec.md goes to an agent that guesses when the spec is vague, then code, then tests and human review, which either ship it or send a fix back to spec.md](diagrams/missing-compiler.png)
 
