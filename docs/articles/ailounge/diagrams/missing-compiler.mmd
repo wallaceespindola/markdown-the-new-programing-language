@@ -1,0 +1,18 @@
+flowchart TB
+  subgraph A["Agent era"]
+    direction LR
+    M["spec.md"] --> G["Agent<br/>guesses when the spec is vague"] --> K["Code"] --> T{"Tests +<br/>human review"}
+    T -->|pass| P["Ship"]
+    T -->|"unclear spec: fix it here first"| M
+  end
+  subgraph C["Classic"]
+    direction LR
+    S["Source code"] --> X["Compiler<br/>rejects what it can't understand"] --> B["Program"]
+  end
+  C ~~~ A
+  classDef hot fill:#ff7a4d,stroke:#c2451a,color:#1a1a1a
+  classDef cool fill:#dbeafe,stroke:#3b82f6,color:#1a1a1a
+  class M,T hot
+  class S,X,B,G,K,P cool
+  style A fill:#f8fafc,stroke:#cbd5e1
+  style C fill:#f8fafc,stroke:#cbd5e1

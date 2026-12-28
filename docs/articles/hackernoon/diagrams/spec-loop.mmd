@@ -1,0 +1,11 @@
+flowchart TD
+    A[Business idea] --> B[Structured specification<br/>Markdown in /specs]
+    B --> C[Planning]
+    C --> D[Implementation tasks]
+    D --> E[AI code generation]
+    E --> F[Automated validation]
+    F --> G[Human review]
+    G --> H[Updated specification]
+    H -.->|spec stays the contract| B
+    classDef spec fill:#1e3a5f,stroke:#4da3ff,color:#fff;
+    class B,H spec;
