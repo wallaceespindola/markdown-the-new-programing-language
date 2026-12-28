@@ -9,11 +9,11 @@ The one-line prompt this replaces: "Create a billing API."
 
 ## User roles
 
-| Role | Can |
-|------|-----|
-| Customer | See their own invoices |
-| Support | See any customer's invoices, add a credit note |
-| Billing job | Create and issue invoices |
+| Role        | Can                                            |
+| ----------- | ---------------------------------------------- |
+| Customer    | See their own invoices                         |
+| Support     | See any customer's invoices, add a credit note |
+| Billing job | Create and issue invoices                      |
 
 ## Domain entities
 
@@ -25,12 +25,12 @@ An issued invoice never changes. Corrections are credit notes.
 
 ## API contracts
 
-| Method and path | Role | Answer |
-|-----------------|------|--------|
-| `GET /invoices?month=2026-07` | Customer, Support | `200` with a page of invoices |
-| `GET /invoices/{number}` | Customer, Support | `200`, or `404` if it isn't visible to the caller |
-| `POST /invoices/runs` | Billing job | `202`, needs an `Idempotency-Key` header |
-| `POST /invoices/{number}/credit-notes` | Support | `201`, or `409` if the credit is larger than what is left on the invoice |
+| Method and path                        | Role              | Answer                                                                   |
+| -------------------------------------- | ----------------- | ------------------------------------------------------------------------ |
+| `GET /invoices?month=2026-07`          | Customer, Support | `200` with a page of invoices                                            |
+| `GET /invoices/{number}`               | Customer, Support | `200`, or `404` if it isn't visible to the caller                        |
+| `POST /invoices/runs`                  | Billing job       | `202`, needs an `Idempotency-Key` header                                 |
+| `POST /invoices/{number}/credit-notes` | Support           | `201`, or `409` if the credit is larger than what is left on the invoice |
 
 ## Validation rules
 

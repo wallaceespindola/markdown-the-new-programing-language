@@ -1,0 +1,4 @@
+# Copies of published posts keep their source as posted
+docs/articles/*/article.md
+# Quoted word for word in the AI Lounge article
+examples/invoice-csv-export/spec*.md

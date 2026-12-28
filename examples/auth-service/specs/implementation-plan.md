@@ -2,13 +2,13 @@
 
 ## Technical choices
 
-| Choice | Decision | Why |
-|--------|----------|-----|
-| Language | Java 25, Spring Boot | What the team runs in production |
-| Database | PostgreSQL | Refresh token rotation needs a transaction |
-| Events | Kafka, through an outbox table | The event and the state change commit together |
-| OpenID Connect | Spring Security client | We don't write protocol code ourselves |
-| Integration tests | Testcontainers, with a mock identity provider | The tests cover the real database and broker |
+| Choice            | Decision                                      | Why                                            |
+| ----------------- | --------------------------------------------- | ---------------------------------------------- |
+| Language          | Java 25, Spring Boot                          | What the team runs in production               |
+| Database          | PostgreSQL                                    | Refresh token rotation needs a transaction     |
+| Events            | Kafka, through an outbox table                | The event and the state change commit together |
+| OpenID Connect    | Spring Security client                        | We don't write protocol code ourselves         |
+| Integration tests | Testcontainers, with a mock identity provider | The tests cover the real database and broker   |
 
 ## Order of work
 
@@ -22,8 +22,8 @@ Each phase ends with its acceptance tests green and a human review. Don't start 
 
 ## Risks
 
-| Risk | Answer |
-|------|--------|
-| Two browser tabs refresh at the same moment and look like token reuse | Only one tab refreshes at a time (Web Locks API). T-08 covers it |
-| A signing key leaks | Stop publishing it at once and sign with a new one. Everyone's access token fails and refreshes |
-| Planned key rotation | Publish both keys, sign with the new one, drop the old one after 10 minutes |
+| Risk                                                                  | Answer                                                                                          |
+| --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Two browser tabs refresh at the same moment and look like token reuse | Only one tab refreshes at a time (Web Locks API). T-08 covers it                                |
+| A signing key leaks                                                   | Stop publishing it at once and sign with a new one. Everyone's access token fails and refreshes |
+| Planned key rotation                                                  | Publish both keys, sign with the new one, drop the old one after 10 minutes                     |

@@ -21,35 +21,35 @@ Markdown isn't literally a programming language. Nothing here runs, and an agent
 
 ## If Markdown were a language
 
-| In a programming language | In a repository with an agent | Example |
-|---------------------------|-------------------------------|---------|
-| Main module | `AGENTS.md` | [AGENTS.md](examples/agent-files/AGENTS.md) |
-| Import | `@file` in `CLAUDE.md` | [CLAUDE.md](examples/agent-files/CLAUDE.md) |
-| Scope | A rule limited to some paths | [api.md](examples/agent-files/.claude/rules/api.md) |
-| Function | A skill | [SKILL.md](examples/agent-files/.claude/skills/spec-review/SKILL.md) |
-| Program | A spec, or a folder of them | [auth-service](examples/auth-service/README.md) |
-| Compile error | The agent's list of open questions | [spec-clarified.md](examples/invoice-csv-export/spec-clarified.md) |
-| Type checker and tests | Acceptance criteria turned into tests, plus human review | [acceptance-tests.md](examples/auth-service/specs/acceptance-tests.md) |
+| In a programming language | In a repository with an agent                            | Example                                                                |
+| ------------------------- | -------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Main module               | `AGENTS.md`                                              | [AGENTS.md](examples/agent-files/AGENTS.md)                            |
+| Import                    | `@file` in `CLAUDE.md`                                   | [CLAUDE.md](examples/agent-files/CLAUDE.md)                            |
+| Scope                     | A rule limited to some paths                             | [api.md](examples/agent-files/.claude/rules/api.md)                    |
+| Function                  | A skill                                                  | [SKILL.md](examples/agent-files/.claude/skills/spec-review/SKILL.md)   |
+| Program                   | A spec, or a folder of them                              | [auth-service](examples/auth-service/README.md)                        |
+| Compile error             | The agent's list of open questions                       | [spec-clarified.md](examples/invoice-csv-export/spec-clarified.md)     |
+| Type checker and tests    | Acceptance criteria turned into tests, plus human review | [acceptance-tests.md](examples/auth-service/specs/acceptance-tests.md) |
 
 ## One page, one PRD or a whole folder
 
-| Size of the work | Write | Example |
-|------------------|-------|---------|
-| Small bug | A failing test and one sentence | |
-| Normal ticket | One-page `spec.md` | [Invoice CSV export](examples/invoice-csv-export/spec.md) |
-| One service or a first release | One PRD | [Billing API](examples/billing-api/PRD.md), [CRM](examples/crm/PRD_specs.md) |
-| A system with several people or agents | A `specs/` folder | [Auth service](examples/auth-service/README.md) |
+| Size of the work                       | Write                           | Example                                                                      |
+| -------------------------------------- | ------------------------------- | ---------------------------------------------------------------------------- |
+| Small bug                              | A failing test and one sentence |                                                                              |
+| Normal ticket                          | One-page `spec.md`              | [Invoice CSV export](examples/invoice-csv-export/spec.md)                    |
+| One service or a first release         | One PRD                         | [Billing API](examples/billing-api/PRD.md), [CRM](examples/crm/PRD_specs.md) |
+| A system with several people or agents | A `specs/` folder               | [Auth service](examples/auth-service/README.md)                              |
 
 If nobody can review the spec in a few minutes, cut it or split it.
 
 ## Repository layout
 
-| Path | Contents |
-|------|----------|
-| `examples/` | Specs, PRDs and agent files, with an [index](examples/README.md) |
-| `templates/` | A blank spec and the prompts that go with it |
-| `docs/articles/` | Local copies of the written pieces, with their images and diagram sources |
-| `docs/glossary.md` | [Glossary](docs/glossary.md) of the terms and acronyms used here |
+| Path               | Contents                                                                  |
+| ------------------ | ------------------------------------------------------------------------- |
+| `examples/`        | Specs, PRDs and agent files, with an [index](examples/README.md)          |
+| `templates/`       | A blank spec and the prompts that go with it                              |
+| `docs/articles/`   | Local copies of the written pieces, with their images and diagram sources |
+| `docs/glossary.md` | [Glossary](docs/glossary.md) of the terms and acronyms used here          |
 
 ## Development
 

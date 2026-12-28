@@ -9,9 +9,9 @@ The one-line prompt this replaces: "Build me a CRM." A CRM can mean almost anyth
 
 ## Actors
 
-| Actor | Description |
-|-------|-------------|
-| Sales rep | Owns contacts and deals |
+| Actor      | Description                                    |
+| ---------- | ---------------------------------------------- |
+| Sales rep  | Owns contacts and deals                        |
 | Sales lead | Sees the whole team's deals and reassigns them |
 
 ## User journeys
@@ -48,12 +48,12 @@ The one-line prompt this replaces: "Build me a CRM." A CRM can mean almost anyth
 
 ## API contracts
 
-| Method and path | Answer |
-|-----------------|--------|
-| `GET /deals?owner=&stage=&missingNextStep=` | `200` with a page of deals |
-| `PATCH /deals/{id}` | `200`, or `409` if someone else changed the deal first |
-| `POST /deals/reassignments` | `200` with the number of deals moved |
-| `POST /contacts/imports` | `202` with an import id, then a result per row |
+| Method and path                             | Answer                                                 |
+| ------------------------------------------- | ------------------------------------------------------ |
+| `GET /deals?owner=&stage=&missingNextStep=` | `200` with a page of deals                             |
+| `PATCH /deals/{id}`                         | `200`, or `409` if someone else changed the deal first |
+| `POST /deals/reassignments`                 | `200` with the number of deals moved                   |
+| `POST /contacts/imports`                    | `202` with an import id, then a result per row         |
 
 ## Acceptance criteria
 

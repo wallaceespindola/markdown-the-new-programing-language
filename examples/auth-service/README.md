@@ -2,14 +2,14 @@
 
 The usual way to ask for this feature is one line, "Build me a user authentication system", followed by corrections. Each correction is a decision somebody had already made and not written down. Here is where each one lives once there is a spec:
 
-| Follow-up prompt | Written down in |
-|------------------|-----------------|
-| "Actually, I wanted JWT." | [constitution.md](specs/constitution.md), [security.md](specs/security.md) |
-| "It also needs OAuth." | [product-spec.md](specs/product-spec.md), [api-spec.md](specs/api-spec.md) |
-| "And multi-tenancy..." | [domain-model.md](specs/domain-model.md), [security.md](specs/security.md) |
-| "It should be event-driven." | [constitution.md](specs/constitution.md), [domain-model.md](specs/domain-model.md) |
-| "Don't use sessions." | [constitution.md](specs/constitution.md) |
-| "Generate integration tests too." | [acceptance-tests.md](specs/acceptance-tests.md), [tasks.md](specs/tasks.md) |
+| Follow-up prompt                  | Written down in                                                                    |
+| --------------------------------- | ---------------------------------------------------------------------------------- |
+| "Actually, I wanted JWT."         | [constitution.md](specs/constitution.md), [security.md](specs/security.md)         |
+| "It also needs OAuth."            | [product-spec.md](specs/product-spec.md), [api-spec.md](specs/api-spec.md)         |
+| "And multi-tenancy..."            | [domain-model.md](specs/domain-model.md), [security.md](specs/security.md)         |
+| "It should be event-driven."      | [constitution.md](specs/constitution.md), [domain-model.md](specs/domain-model.md) |
+| "Don't use sessions."             | [constitution.md](specs/constitution.md)                                           |
+| "Generate integration tests too." | [acceptance-tests.md](specs/acceptance-tests.md), [tasks.md](specs/tasks.md)       |
 
 ## Reading order
 

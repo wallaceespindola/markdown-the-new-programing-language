@@ -8,13 +8,13 @@
 
 ## States
 
-| Situation | What the user sees |
-|-----------|--------------------|
-| Unknown tenant address | "We can't find this workspace. Check the address with your admin." |
-| Sign-in cancelled or refused by the provider | "Sign-in didn't finish. Try again." with the same button |
-| User has no membership in the tenant | "Your account isn't part of this workspace. Ask your admin for access." |
-| Refresh fails while working | A dialog over the page: "Please sign in again." Unsaved input stays on the page |
-| Last admin tries to remove themselves | "A workspace needs at least one admin. Add another one first." |
+| Situation                                    | What the user sees                                                              |
+| -------------------------------------------- | ------------------------------------------------------------------------------- |
+| Unknown tenant address                       | "We can't find this workspace. Check the address with your admin."              |
+| Sign-in cancelled or refused by the provider | "Sign-in didn't finish. Try again." with the same button                        |
+| User has no membership in the tenant         | "Your account isn't part of this workspace. Ask your admin for access."         |
+| Refresh fails while working                  | A dialog over the page: "Please sign in again." Unsaved input stays on the page |
+| Last admin tries to remove themselves        | "A workspace needs at least one admin. Add another one first."                  |
 
 ## Rules
 

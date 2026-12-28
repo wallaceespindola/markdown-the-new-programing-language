@@ -11,6 +11,7 @@ Documentation-only repository: Markdown examples, templates and local copies of 
 
 ## Commands
 
+- `make format`: align tables and spacing with Prettier. It skips what `.prettierignore` lists.
 - `make lint`: markdownlint. Articles have a looser config in `docs/articles/.markdownlint.json`.
 - `make links`: offline link check (needs lychee).
 - `make diagrams`: render `.mmd` sources to PNG.

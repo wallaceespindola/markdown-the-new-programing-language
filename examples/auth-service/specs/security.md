@@ -2,12 +2,12 @@
 
 ## Tokens
 
-| Rule | Value |
-|------|-------|
-| Access token lifetime | 10 minutes |
-| Access token signature | ES256. Services reject any other `alg` |
-| Refresh token lifetime | 30 days, renewed on each use |
-| Refresh token storage | SHA-256 hash of a 256-bit random value |
+| Rule                    | Value                                                                    |
+| ----------------------- | ------------------------------------------------------------------------ |
+| Access token lifetime   | 10 minutes                                                               |
+| Access token signature  | ES256. Services reject any other `alg`                                   |
+| Refresh token lifetime  | 30 days, renewed on each use                                             |
+| Refresh token storage   | SHA-256 hash of a 256-bit random value                                   |
 | Refresh token transport | Cookie with `HttpOnly`, `Secure`, `SameSite=Strict` and the refresh path |
 
 - Refresh tokens rotate: each one works once and returns the next.

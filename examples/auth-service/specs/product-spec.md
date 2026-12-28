@@ -6,11 +6,11 @@ Employees of our customers sign in with the account they already have at work, a
 
 ## Users
 
-| Role | Needs |
-|------|-------|
-| Member | Sign in once and keep working through the day |
-| Tenant admin | Connect the company's identity provider, see members, remove access |
-| Service developer | Verify a caller without calling the auth service on every request |
+| Role              | Needs                                                               |
+| ----------------- | ------------------------------------------------------------------- |
+| Member            | Sign in once and keep working through the day                       |
+| Tenant admin      | Connect the company's identity provider, see members, remove access |
+| Service developer | Verify a caller without calling the auth service on every request   |
 
 ## Requirements
 
