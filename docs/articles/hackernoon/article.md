@@ -1,6 +1,6 @@
 <!--
 HackerNoon metadata (adapted republish)
-Status: submitted, not published. This copy is the submitted text, so it has no link to this repository yet
+Status: submitted, not published. Repository link and banner updated in the submitted story on 2026-12-29
 Title: Your AI Agent Doesn't Need a Better Prompt. It Needs a Spec.
 Canonical (first published): https://medium.com/@wallaceespindola/markdown-is-becoming-the-language-of-software-engineering-in-the-ai-era-f727dbce788c
 Original on HackerNoon: No
@@ -164,6 +164,8 @@ That future doesn't feel hypothetical anymore. Plenty of teams are already movin
 I don't think Markdown is becoming a programming language in the traditional sense. I do think it is becoming the medium where humans state intent and AI turns that intent into software.
 
 You can test this on your next ticket without adopting any framework. Before you open the chat, write a one-page `spec.md`: goal, rules, constraints, acceptance criteria, the edge cases you already know. Hand that to the agent instead of a one-line prompt, then count the follow-ups again. If the number drops, you've just found out where your time was going. The skill worth building over the next few years isn't typing code faster. It's writing specs an agent can't misread.
+
+**Examples repository:** the spec folder, the single-file PRD, `AGENTS.md` and the other Markdown examples behind this article are in [github.com/wallaceespindola/markdown-the-new-programing-language](https://github.com/wallaceespindola/markdown-the-new-programing-language).
 
 ## References
 
