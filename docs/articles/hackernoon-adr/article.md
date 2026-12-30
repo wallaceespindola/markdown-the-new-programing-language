@@ -12,6 +12,8 @@ Featured image: banner.jpg (1400x600)
 
 # Your AI Agent Keeps Undoing Decisions Nobody Wrote Down
 
+![Laptop showing an architecture decision record with status, context, decision and consequences, in front of a neon sunset](banner.jpg)
+
 **TL;DR:** Teams lose the reasons behind their big decisions, and AI coding agents make that worse by cheerfully proposing what you already rejected. Architecture Decision Records fix it with a short Markdown file per decision: context, choice, consequences.
 
 Ask a coding agent to add caching to a service and there's a fair chance it suggests the exact library your team ruled out last spring. It isn't being careless. The reason you ruled it out lives in a Slack thread, a meeting nobody recorded and the memory of someone who has since changed teams (and, honestly, jobs). The agent can read every line of your code, and none of it says why. It's not hallucinating. It's just new here.
@@ -190,6 +192,8 @@ It’s that simple, no more, no less.
 Code tells you what a system does. It almost never tells you what was considered and rejected, and that's exactly the knowledge that disappears first, for people and for the AI tools now reading your repository alongside them.
 
 You don't need to backfill years of history. Pick the next decision that's hard to reverse, write a one-page ADR in `docs/adr/`, and point your team (and your agent's instructions file) at that folder. In a few months you'll have a record that answers "why is it like this?" before anyone has to ask, and a coding assistant that finally stops suggesting the thing you already said no to. Twice.
+
+**Examples repository:** a filled-in decision record, its index and the other Markdown examples are in [github.com/wallaceespindola/markdown-the-new-programing-language](https://github.com/wallaceespindola/markdown-the-new-programing-language).
 
 ---
 

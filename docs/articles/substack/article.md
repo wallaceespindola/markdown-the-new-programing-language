@@ -12,6 +12,8 @@ Subscribe widgets left out of this copy
 
 ![Abstract ribbon of amber light on a dark background with the words Spec first](banner.png)
 
+**TL;DR:** I now write more Markdown than Java, because a clear spec gets better results from AI than a clever prompt. The code still matters. It just comes later.
+
 ***Welcome back to Code & Coffee.***
 
 Every so often, a technology comes along that doesn’t just change how we build software. It changes **where the real engineering happens**.
@@ -189,6 +191,10 @@ Only then do I ask AI to implement it.
 The second experience feels less like prompting.
 
 It feels like engineering.
+
+Here is what that second experience looks like as a loop:
+
+![Diagram: write a one-page spec, let the agent ask, test, build and check, then send answers and corrections back to the spec](diagrams/spec-loop.png)
 
 ---
 
@@ -391,11 +397,13 @@ If you enjoyed this article, consider subscribing. Every week I share thoughts o
 
 ---
 
-### About the Author
+Need more tech insights?<br>
+Check out my GitHub, LinkedIn, and Speaker Deck.<br>
+Happy coding!
 
-**Wallace Espindola**\
-Senior Software Engineer | Solution Architect | AI Enthusiast
+Wallace Espindola, Solution Architect
 
-- 💼 LinkedIn: <https://www.linkedin.com/in/wallaceespindola/>
-- 💻 GitHub: <https://github.com/wallaceespindola>
-- 🌐 Website: <https://wtechitsolutions.com>
+GitHub: <https://github.com/wallaceespindola/><br>
+LinkedIn: <https://www.linkedin.com/in/wallaceespindola/><br>
+Speaker Deck: <https://speakerdeck.com/wallacese><br>
+Website: <https://wtechitsolutions.com>

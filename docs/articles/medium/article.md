@@ -11,6 +11,8 @@ Topics: Artificial Intelligence, AI Agent, Programming, Software Development, Sp
 
 ![Abstract ribbon of magenta and orange light on a dark background with the words Intent first](banner.png)
 
+**TL;DR:** AI coding tools fill every gap you leave in a request. I think the lasting work is moving from writing code to writing specifications, and Markdown is where those specifications live.
+
 *“Every technological shift changes what developers spend most of their time thinking about.”*
 
 The first time I used an AI coding assistant, I thought the most significant change would be how quickly it could generate code.
@@ -199,6 +201,10 @@ Notice what’s missing.
 
 The specification never leaves the center of the process.
 
+There is one gap in that picture. A compiler rejects what it can’t understand, but an agent guesses, so tests and review have to do that job:
+
+![Diagram: a compiler rejects source code it can't understand, while an agent guesses when spec.md is vague, so tests and review do the compiler's job](diagrams/missing-compiler.png)
+
 ## Engineering Becomes More Human, Not Less
 
 There’s an understandable fear that AI reduces the role of software engineers.
@@ -312,12 +318,15 @@ If this topic interests you, these resources provide an excellent starting point
 - CJ Roth — *Building an Elite Engineering Culture*\
   <https://www.cjroth.com/blog/2026-02-18-building-an-elite-engineering-culture>
 
-## About the Author
+---
 
-I’m **Wallace Espindola**, a Software Engineer Sr. and Solution Architect passionate about AI-native software engineering, distributed systems, cloud architecture, and developer productivity.
+Need more tech insights?<br>
+Check out my GitHub, LinkedIn, and Speaker Deck.<br>
+Happy coding!
 
-If you enjoyed this article, feel free to connect:
+Wallace Espindola, Solution Architect
 
-- LinkedIn: <https://www.linkedin.com/in/wallaceespindola/>
-- GitHub: <https://github.com/wallaceespindola>
-- Website: [https://wtechitsolutions.com](https://wtechitsolutions.com/)
+GitHub: <https://github.com/wallaceespindola/><br>
+LinkedIn: <https://www.linkedin.com/in/wallaceespindola/><br>
+Speaker Deck: <https://speakerdeck.com/wallacese><br>
+Website: <https://wtechitsolutions.com>

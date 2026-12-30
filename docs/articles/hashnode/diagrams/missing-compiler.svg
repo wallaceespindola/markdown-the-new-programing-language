@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1290" height="510" viewBox="0 0 1290 510" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d97706"/>
+    </marker>
+    <filter id="s" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1290" height="510" fill="#ffffff"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#475569">Classic</text>
+  <text x="40" y="284" font-size="20" font-weight="700" fill="#475569">Agent era</text>
+  <rect x="40" y="62" width="240" height="120" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5" filter="url(#s)"/>
+  <text x="160.0" y="116.0" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Source code</text>
+  <text x="160.0" y="146.0" text-anchor="middle" font-size="19" fill="#475569">Java, Python, Go</text>
+  <rect x="370" y="62" width="240" height="120" rx="16" fill="#0f1b3d" stroke="#0f1b3d" stroke-width="2.5" filter="url(#s)"/>
+  <text x="490.0" y="106.0" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">Compiler</text>
+  <text x="490.0" y="136.0" text-anchor="middle" font-size="19" fill="#a5b4fc">rejects what it</text>
+  <text x="490.0" y="161.0" text-anchor="middle" font-size="19" fill="#a5b4fc">can't understand</text>
+  <path d="M282,122 L366,122" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <rect x="700" y="62" width="240" height="120" rx="16" fill="#ecfdf9" stroke="#14b8a6" stroke-width="2.5" filter="url(#s)"/>
+  <text x="820.0" y="116.0" text-anchor="middle" font-size="24" font-weight="700" fill="#0b3b36">Program</text>
+  <text x="820.0" y="146.0" text-anchor="middle" font-size="19" fill="#0f766e">it runs</text>
+  <path d="M612,122 L696,122" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M490,182 L490,214 L160,214 L160,186" fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="9 7" marker-end="url(#aw)"/>
+  <text x="325" y="236" text-anchor="middle" font-size="18" font-style="italic" fill="#d97706">errors</text>
+  <rect x="40" y="302" width="200" height="120" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5" filter="url(#s)"/>
+  <text x="140.0" y="356.0" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">spec.md</text>
+  <text x="140.0" y="386.0" text-anchor="middle" font-size="19" fill="#475569">goal, rules, criteria</text>
+  <rect x="290" y="302" width="200" height="120" rx="16" fill="#eef2ff" stroke="#6366f1" stroke-width="2.5" filter="url(#s)"/>
+  <text x="390.0" y="346.0" text-anchor="middle" font-size="24" font-weight="700" fill="#1e1b4b">Agent</text>
+  <text x="390.0" y="376.0" text-anchor="middle" font-size="19" fill="#4f46e5">guesses when the</text>
+  <text x="390.0" y="401.0" text-anchor="middle" font-size="19" fill="#4f46e5">spec is vague</text>
+  <path d="M242,362 L286,362" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <rect x="540" y="302" width="200" height="120" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5" filter="url(#s)"/>
+  <text x="640.0" y="356.0" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Code</text>
+  <text x="640.0" y="386.0" text-anchor="middle" font-size="19" fill="#475569">looks finished</text>
+  <path d="M492,362 L536,362" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <rect x="790" y="302" width="200" height="120" rx="16" fill="#fff7ed" stroke="#f59e0b" stroke-width="2.5" filter="url(#s)"/>
+  <text x="890.0" y="356.0" text-anchor="middle" font-size="24" font-weight="700" fill="#7c2d12">Tests + review</text>
+  <text x="890.0" y="386.0" text-anchor="middle" font-size="19" fill="#b45309">do the compiler's job</text>
+  <path d="M742,362 L786,362" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <rect x="1040" y="302" width="200" height="120" rx="16" fill="#ecfdf9" stroke="#14b8a6" stroke-width="2.5" filter="url(#s)"/>
+  <text x="1140.0" y="368.0" text-anchor="middle" font-size="24" font-weight="700" fill="#0b3b36">Ship</text>
+  <path d="M992,362 L1036,362" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M890,422 L890,466 L140,466 L140,426" fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="9 7" marker-end="url(#aw)"/>
+  <text x="515" y="492" text-anchor="middle" font-size="18" font-style="italic" fill="#d97706">unclear spec: fix it here first, then the code</text>
+</svg>

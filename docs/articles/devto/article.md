@@ -9,6 +9,8 @@ Tags: ai, programming, markdown, softwareengineering
 
 ![Abstract ribbon of pink and yellow light on a dark background with the words Specs into code](banner.png)
 
+**TL;DR:** When an AI agent writes the code, the file that matters most is the spec. Put goals, rules and acceptance criteria in Markdown, keep it in the repo, and the agent has far less to guess.
+
 > *What if the most important file in your next software project isn't a `.java`, `.ts`, or `.py` file—but a `.md` file?*
 
 The rise of AI coding assistants has changed how many of us write software.
@@ -131,6 +133,10 @@ specs/
 None of these files execute.
 
 Yet together they describe almost everything needed to build the software.
+
+The agent's own instruction files fit the same picture. Read together, they work a bit like a program:
+
+![Diagram: CLAUDE.md imports AGENTS.md, path rules and skills feed spec.md, and the tests come from the criteria in spec.md](diagrams/repo-as-program.png)
 
 ---
 
@@ -322,11 +328,13 @@ I'd love to hear how you're using AI in your development workflow.
 
 ---
 
-**About the author**
+Need more tech insights? Check out my GitHub, LinkedIn, and Speaker Deck.
 
-**Wallace Espindola**
-Senior Software Engineer | Solution Architect | AI Enthusiast
+Happy coding!
 
-- 💼 LinkedIn: <https://www.linkedin.com/in/wallaceespindola/>
-- 💻 GitHub: <https://github.com/wallaceespindola>
-- 🌐 Website: <https://wtechitsolutions.com>
+Wallace Espindola, Solution Architect
+
+- GitHub: <https://github.com/wallaceespindola/>
+- LinkedIn: <https://www.linkedin.com/in/wallaceespindola/>
+- Speaker Deck: <https://speakerdeck.com/wallacese>
+- Website: <https://wtechitsolutions.com>

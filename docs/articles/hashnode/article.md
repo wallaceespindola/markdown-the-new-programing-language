@@ -9,6 +9,8 @@ Tags: ai, markdown, programming-blogs, software-development, spec-driven-develop
 
 ![Abstract ribbon of teal and lilac light on a dark background with the words Spec to software](banner.png)
 
+**TL;DR:** Markdown won't replace your programming language, but in AI-assisted projects the spec is where the real decisions sit. Write it first, version it, and let tests and review catch what the agent guessed.
+
 > *In an AI-assisted project, the most important file may not be a `.java`, `.ts` or `.py` file at all. It may be a `.md` file.*
 
 The rise of AI coding assistants has changed how many of us write software.
@@ -96,6 +98,10 @@ Validation
 ```
 
 Every AI agent now works from the same shared understanding.
+
+One step has no equivalent of a compiler, which is why validation matters so much here:
+
+![Diagram: a compiler rejects source code it can't understand, while an agent guesses when spec.md is vague, so tests and review do the compiler's job](diagrams/missing-compiler.png)
 
 ---
 
@@ -309,16 +315,17 @@ Are we moving toward **spec-first engineering**, or do you think code will alway
 
 I'd love to hear how you're using AI in your development workflow.
 
+Pick one small feature and write its spec in Markdown before any code. Then let the AI build from it and see how much of the review turns into checking the spec instead of the code.
+
 ---
 
-**About the author**
+Need more tech insights?<br>
+Check out my GitHub, LinkedIn, and Speaker Deck.<br>
+Happy coding!
 
-**Wallace Espindola**
+Wallace Espindola, Solution Architect
 
-Senior Software Engineer | Solution Architect | AI Enthusiast
-
-- 💼 LinkedIn: <https://www.linkedin.com/in/wallaceespindola/>
-- 💻 GitHub: <https://github.com/wallaceespindola>
-- 🌐 Website: <https://wtechitsolutions.com>
-
-Pick one small feature and write its spec in Markdown before any code. Then let the AI build from it and see how much of the review turns into checking the spec instead of the code.
+GitHub: <https://github.com/wallaceespindola/><br>
+LinkedIn: <https://www.linkedin.com/in/wallaceespindola/><br>
+Speaker Deck: <https://speakerdeck.com/wallacese><br>
+Website: <https://wtechitsolutions.com>

@@ -10,6 +10,8 @@ Hashtags: #SpecDrivenDevelopment #Markdown #SoftwareEngineering #ArtificialIntel
 
 ![Abstract ribbon of blue light on a dark background with the words Markdown as code](banner.png)
 
+**TL;DR:** Spec-driven development makes a reviewed Markdown specification the source of truth and treats code as its output. Engineers spend more time on constraints, criteria and review, and less on typing.
+
 > *"We're entering an era where software is no longer primarily written. It's increasingly specified."*
 
 For decades, software engineering has revolved around one fundamental assumption:
@@ -242,6 +244,10 @@ Repeat the loop again...
 
 Instead of dozens of prompts scattered across conversations, the specification becomes persistent institutional knowledge.
 
+For a single feature, the same loop can start with one page:
+
+![Diagram: write a one-page spec, let the agent ask, test, build and check, then send answers and corrections back to the spec](diagrams/spec-loop.png)
+
 ---
 
 ## What This Means for Teams
@@ -316,14 +322,15 @@ If you're interested in exploring Spec-Driven Development further, these are exc
 
 ---
 
-## About the Author
+Need more tech insights? Check out my GitHub, LinkedIn, and Speaker Deck.
 
-**Wallace Espindola**
+Happy coding!
 
-Senior Software Engineer | Solution Architect | AI & Cloud Enthusiast
+Wallace Espindola, Solution Architect
 
-💼 LinkedIn <https://www.linkedin.com/in/wallaceespindola/>
-
-💻 GitHub <https://github.com/wallaceespindola>
+- GitHub: <https://github.com/wallaceespindola/>
+- LinkedIn: <https://www.linkedin.com/in/wallaceespindola/>
+- Speaker Deck: <https://speakerdeck.com/wallacese>
+- Website: <https://wtechitsolutions.com>
 
 \#SpecDrivenDevelopment #Markdown #SoftwareEngineering #ArtificialIntelligence #AICoding
