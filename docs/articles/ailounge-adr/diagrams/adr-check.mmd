@@ -1,0 +1,12 @@
+flowchart LR
+  T["Task"] --> I["Agent reads the<br/>decision index"] --> Q{"Plan touches<br/>a decision?"}
+  Q -->|no| B["Build it"]
+  Q -->|yes| R["Read the<br/>ADR"] --> C{"Plan agrees<br/>with it?"}
+  C -->|yes| B
+  C -->|no| S["Stop and ask"] --> H{"A person<br/>decides"}
+  H -->|"keep the decision"| I
+  H -->|"reasons changed"| N["New ADR<br/>supersedes the old one"] --> I
+  classDef hot fill:#ff7a4d,stroke:#c2451a,color:#1a1a1a
+  classDef cool fill:#dbeafe,stroke:#3b82f6,color:#1a1a1a
+  class S,H hot
+  class T,I,Q,B,R,C,N cool
