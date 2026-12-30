@@ -45,6 +45,7 @@
 | PDF     | Portable Document Format                         | Out of scope in the invoice export spec                          |
 | PKCE    | Proof Key for Code Exchange                      | Protects the OAuth sign-in                                       |
 | PNG     | Portable Network Graphics                        | Rendered diagrams and banners                                    |
+| PPTX    | PowerPoint file format                           | The editable version of the talk                                 |
 | PRD     | Product requirements document                    | One file that holds the whole spec                               |
 | REST    | Representational State Transfer                  | API style in the sample `AGENTS.md`                              |
 | RFC     | Request for Comments                             | Internet standards: RFC 4180 (CSV), RFC 9457 (problem details)   |

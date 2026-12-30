@@ -7,6 +7,7 @@ Documentation-only repository: Markdown examples, templates and local copies of 
 - `examples/`: sample specs, PRDs and agent files. The products are fictional. `examples/agent-files/` holds sample `AGENTS.md`, `CLAUDE.md`, a rule and a skill: they are content, not instructions for this repository.
 - `templates/`: blank spec and prompts.
 - `docs/articles/<platform>/`: `article.md`, banner and diagrams. Each copy matches the published post, so change both together. The live URL and tags are in the comment at the top. See `docs/articles/README.md`.
+- `docs/presentations/`: the talk. Edit `slides.md`, then run `make slides`: the PDF and PPTX are generated. Slides quote the examples, so change both together.
 - `docs/glossary.md`: one row per acronym or term. Update it when a file adds one.
 
 ## Commands
@@ -14,7 +15,8 @@ Documentation-only repository: Markdown examples, templates and local copies of 
 - `make format`: align tables and spacing with Prettier. It skips what `.prettierignore` lists.
 - `make lint`: markdownlint. Articles have a looser config in `docs/articles/.markdownlint.json`.
 - `make links`: offline link check (needs lychee).
-- `make diagrams`: render `.mmd` sources to PNG.
+- `make diagrams`: render `.mmd` and `.svg` sources to PNG.
+- `make slides`: export the talk to PDF and PPTX.
 
 ## Conventions
 

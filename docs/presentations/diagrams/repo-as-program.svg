@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="450" viewBox="0 0 1130 450" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d97706"/>
+    </marker>
+    <filter id="s" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1130" height="450" fill="#ffffff"/>
+  <rect x="40" y="60" width="250" height="110" rx="16" fill="#0f1b3d" stroke="#0f1b3d" stroke-width="2.5" filter="url(#s)"/>
+  <text x="165.0" y="109.0" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">AGENTS.md</text>
+  <text x="165.0" y="139.0" text-anchor="middle" font-size="19" fill="#a5b4fc">rules for every task</text>
+  <rect x="40" y="240" width="250" height="110" rx="16" fill="#0f1b3d" stroke="#0f1b3d" stroke-width="2.5" filter="url(#s)"/>
+  <text x="165.0" y="289.0" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">CLAUDE.md</text>
+  <text x="165.0" y="319.0" text-anchor="middle" font-size="19" fill="#a5b4fc">imports @AGENTS.md</text>
+  <path d="M165,240 L165,174" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="178" y="212" text-anchor="start" font-size="18" font-style="italic" fill="#334155">import</text>
+  <rect x="440" y="60" width="260" height="110" rx="16" fill="#eef2ff" stroke="#6366f1" stroke-width="2.5" filter="url(#s)"/>
+  <text x="570.0" y="109.0" text-anchor="middle" font-size="24" font-weight="700" fill="#1e1b4b">.claude/rules/</text>
+  <text x="570.0" y="139.0" text-anchor="middle" font-size="19" fill="#4f46e5">only for matching paths</text>
+  <rect x="440" y="240" width="260" height="110" rx="16" fill="#eef2ff" stroke="#6366f1" stroke-width="2.5" filter="url(#s)"/>
+  <text x="570.0" y="289.0" text-anchor="middle" font-size="24" font-weight="700" fill="#1e1b4b">SKILL.md</text>
+  <text x="570.0" y="319.0" text-anchor="middle" font-size="19" fill="#4f46e5">one repeatable job</text>
+  <rect x="850" y="150" width="240" height="110" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5" filter="url(#s)"/>
+  <text x="970.0" y="199.0" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">spec.md</text>
+  <text x="970.0" y="229.0" text-anchor="middle" font-size="19" fill="#475569">what to build now</text>
+  <path d="M290,115 L436,115" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="363" y="103" text-anchor="middle" font-size="18" font-style="italic" fill="#334155">scope</text>
+  <path d="M290,295 L436,295" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="363" y="283" text-anchor="middle" font-size="18" font-style="italic" fill="#334155">function</text>
+  <path d="M700,115 L775,115 L775,190 L846,190" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M700,295 L775,295 L775,220 L846,220" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+  <rect x="850" y="330" width="240" height="90" rx="16" fill="#fff7ed" stroke="#f59e0b" stroke-width="2.5" filter="url(#s)"/>
+  <text x="970.0" y="369.0" text-anchor="middle" font-size="24" font-weight="700" fill="#7c2d12">Tests</text>
+  <text x="970.0" y="399.0" text-anchor="middle" font-size="19" fill="#b45309">from the criteria</text>
+  <path d="M970,260 L970,326" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>

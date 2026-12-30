@@ -2,3 +2,5 @@
 docs/articles/*/article.md
 # Quoted word for word in the AI Lounge article
 examples/invoice-csv-export/spec*.md
+# Marp source: slide layout depends on the exact spacing
+docs/presentations/slides.md

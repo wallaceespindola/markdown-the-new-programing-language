@@ -44,12 +44,13 @@ If nobody can review the spec in a few minutes, cut it or split it.
 
 ## Repository layout
 
-| Path               | Contents                                                                  |
-| ------------------ | ------------------------------------------------------------------------- |
-| `examples/`        | Specs, PRDs and agent files, with an [index](examples/README.md)          |
-| `templates/`       | A blank spec and the prompts that go with it                              |
-| `docs/articles/`   | Local copies of the written pieces, with their images and diagram sources |
-| `docs/glossary.md` | [Glossary](docs/glossary.md) of the terms and acronyms used here          |
+| Path                  | Contents                                                                                            |
+| --------------------- | --------------------------------------------------------------------------------------------------- |
+| `examples/`           | Specs, PRDs and agent files, with an [index](examples/README.md)                                    |
+| `templates/`          | A blank spec and the prompts that go with it                                                        |
+| `docs/articles/`      | Local copies of the written pieces, with their images and diagram sources                           |
+| `docs/presentations/` | The talk: Marp source, PDF, editable PPTX and [how to open it](docs/presentations/GOOGLE_SLIDES.md) |
+| `docs/glossary.md`    | [Glossary](docs/glossary.md) of the terms and acronyms used here                                    |
 
 ## Development
 
@@ -59,7 +60,8 @@ The project is documentation only.
 make help       # list targets
 make lint       # markdownlint
 make links      # offline link check (needs lychee: brew install lychee)
-make diagrams   # render the Mermaid sources to PNG
+make diagrams   # render the Mermaid and SVG sources to PNG
+make slides     # export the talk to PDF and PPTX
 ```
 
 CI runs the lint and the link check on every push and pull request.
