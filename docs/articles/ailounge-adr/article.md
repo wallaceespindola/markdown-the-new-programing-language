@@ -5,7 +5,8 @@ Title: Your coding agent can't see what you already rejected
 Spaces (max 4): AI Engineering, Agents, Vibe-coding
 Tags: Architecture decision records, AI agents, Software architecture
 Cover: banner.jpg (first image, 1600x900); second image: diagrams/adr-check.png
-Status: draft, not posted
+Live: https://ai.lounge.ai/p/your-coding-agent-can-t-see-what-you-already-rejected-dec-30-2026
+Published: 2026-12-30
 Earlier article on ADRs: https://medium.com/@wallaceespindola/architecture-decision-records-made-easy-e2a0934dbc64
 -->
 

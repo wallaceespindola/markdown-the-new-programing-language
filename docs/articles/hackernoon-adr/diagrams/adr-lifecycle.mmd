@@ -1,0 +1,8 @@
+flowchart LR
+    P[Proposed] -->|review| A[Accepted]
+    P -->|review| R[Rejected]
+    A -->|no longer applies| D[Deprecated]
+    A -->|replaced by a newer ADR| S[Superseded]
+    S -.->|links to| N[ADR-00N<br/>new decision]
+    classDef ok fill:#1e3a5f,stroke:#4da3ff,color:#fff;
+    class A ok;

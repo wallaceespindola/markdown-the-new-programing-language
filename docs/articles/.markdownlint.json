@@ -2,5 +2,6 @@
   "extends": "../../.markdownlint.json",
   "MD001": false,
   "MD026": false,
-  "MD028": false
+  "MD028": false,
+  "MD029": false
 }
