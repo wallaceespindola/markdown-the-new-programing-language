@@ -22,6 +22,7 @@
 
 | Acronym | Stands for                                       | In this project                                                  |
 | ------- | ------------------------------------------------ | ---------------------------------------------------------------- |
+| ACID    | Atomicity, consistency, isolation, durability    | Database guarantees named in the decision records article        |
 | AA      | Middle conformance level of WCAG                 | Accessibility target in the CRM example                          |
 | ADR     | Architecture decision record                     | One decision, its reasons and what was rejected (`examples/adr`) |
 | AI      | Artificial intelligence                          | The models behind coding agents                                  |
