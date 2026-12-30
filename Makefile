@@ -1,6 +1,4 @@
 # Docs-only project: Markdown articles, examples and diagrams.
-MMD := $(shell find docs -name '*.mmd')
-SVG := $(shell find docs -name '*.svg')
 NAME := markdown-the-new-programing-language
 
 .PHONY: help diagrams format lint links slides check
@@ -9,8 +7,8 @@ help: ## Show targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  %-10s %s\n", $$1, $$2}'
 
 diagrams: ## Render all Mermaid and SVG sources to PNG next to their source
-	@for f in $(MMD); do npx -y @mermaid-js/mermaid-cli -i "$$f" -o "$${f%.mmd}.png" -b white; done
-	@for f in $(SVG); do rsvg-convert -z 2 -b white "$$f" -o "$${f%.svg}.png"; done
+	@find docs -name '*.mmd' -exec sh -c 'for f do npx -y @mermaid-js/mermaid-cli -i "$$f" -o "$${f%.mmd}.png" -b white; done' sh {} +
+	@find docs -name '*.svg' -exec sh -c 'for f do rsvg-convert -z 2 -b white "$$f" -o "$${f%.svg}.png"; done' sh {} +
 
 format: ## Format Markdown (published copies are skipped, see .prettierignore)
 	npx -y prettier --prose-wrap preserve --embedded-language-formatting=off --write "**/*.md"
